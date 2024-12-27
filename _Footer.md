@@ -1,0 +1,2 @@
+### © Ömer Faruk ARAN | [omerfarukaran.com.tr](https://omerfarukaran.com.tr) | [aran.net.tr](https://aran.net.tr)  
+Güncellemeler için beni takip edin! [Instagram @teknoaran](https://instagram.com/teknoaran)  

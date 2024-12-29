@@ -58,10 +58,11 @@ ESP32'yi flashlamak için aşağıdaki donanımlardan birini kullanabilirsiniz:
 <img src="https://github.com/user-attachments/assets/00d5a7d1-ed77-4af9-bff0-00d102125446" width="300">
 
 ### 3. **Home Assistant Görünümü**  
-Home Assistant entegrasyonundan sonra cihazınızın kontrol paneli şu şekilde görünecektir:  
-<img src="https://github.com/user-attachments/assets/b2113ca9-0813-416b-aa7d-71e290f47818" width="300">
+Home Assistant entegrasyonundan sonra cihazınızın kontrol paneli şu şekilde görünecektir:
+  
+<img src="https://github.com/user-attachments/assets/02146911-fe3f-4a73-9bfb-2f06e19a47cc" width="300">
+<img src="https://github.com/user-attachments/assets/853bab76-1e9c-43cd-ba67-4e66cdca0bd4" width="300">
 <img src="https://github.com/user-attachments/assets/c055abd1-e377-469d-934c-e1b0359a0dcf" width="300">
-<img src="https://github.com/user-attachments/assets/63ba4715-e34e-4141-adef-402516baab9b" width="300">
 
 ### 4. **Çaycı Görünümü**  
 <img src="https://github.com/user-attachments/assets/19c6a741-9d1c-4406-b65f-ccca9d37e8c2" alt="Karaca RoboTea" width="500">
